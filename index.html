@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumaiya Nursery | Fresh Plants Delivered</title>
+    <style>
+        /* --- DESIGN SETTINGS (White & Green Theme) --- */
+        :root {
+            --primary-green: #2e8b57; /* Sea Green */
+            --dark-green: #1f633d;
+            --light-green: #f0fdf4;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --white: #ffffff;
+            --bg-gray: #f9fafb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-gray);
+            color: var(--text-dark);
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        @media (min-width: 768px) {
+            .nav-container {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        h1 {
+            color: var(--primary-green);
+            font-size: 28px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-green);
+        }
+
+        /* --- MAIN CONTENT & CATEGORIES --- */
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .category-section {
+            margin-bottom: 60px;
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .category-title {
+            color: var(--primary-green);
+            font-size: 24px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--light-green);
+            padding-bottom: 10px;
+        }
+
+        /* --- PLANT CARDS GRID --- */
+        .plant-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--white);
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        .plant-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #e5e7eb; /* Placeholder color while loading */
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .plant-name {
+            font-size: 18px;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .plant-desc {
+            font-size: 13px;
+            color: var(--text-light);
+            margin-bottom: 12px;
+            height: 38px; /* Keeps cards uniform even if description lengths vary */
+            overflow: hidden;
+        }
+
+        .plant-price {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        /* --- WHATSAPP BUTTON --- */
+        .wa-btn {
+            display: block;
+            background-color: #25D366; /* Official WhatsApp Green */
+            color: var(--white);
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .wa-btn:hover {
+            background-color: #1ebd5a;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--primary-green);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER START -->
+    <header>
+        <div class="nav-container">
+            <h1>🌿 Sumaiya Nursery</h1>
+            <nav>
+                <ul>
+                    <li><a href="#bamboo">Bamboo Plants</a></li>
+                    <li><a href="#black-bamboo">Black Bamboo</a></li>
+                    <li><a href="#nutan-bamboo">Nutan Bamboo</a></li>
+                    <li><a href="#mahogany">Mahogany</a></li>
+                    <li><a href="#fruit">Fruit Plants</a></li>
+                    <li><a href="#ornamental">Ornamental</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- HEADER END -->
+
+    <main>
+
+        <!-- CATEGORY: BAMBOO PLANTS -->
+        <section id="bamboo" class="category-section">
+            <h2 class="category-title">Bamboo Plants</h2>
+            <div class="plant-grid">
+                
+                <!-- START OF A SINGLE PLANT CARD (Copy this to add more plants) -->
+                <div class="card">
+                    <!-- Replace the URL in 'src' with your actual photo link -->
+                    <img src="https://images.unsplash.com/photo-1597054284587-c1d408ba1c17?auto=format&fit=crop&w=400&q=80" alt="Green Bamboo" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">Green Bamboo</h3>
+                        <p class="plant-desc">Fast-growing, excellent for screening and privacy.</p>
+                        <p class="plant-price">₹150</p>
+                        <!-- Change the plant name in the WhatsApp link text below -->
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20Green%20Bamboo%20(₹150)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+                <!-- END OF SINGLE PLANT CARD -->
+
+                <!-- DUPLICATE CARD EXAMPLE -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1622312674338-7f92025ccaf3?auto=format&fit=crop&w=400&q=80" alt="Golden Bamboo" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">Golden Bamboo</h3>
+                        <p class="plant-desc">Beautiful yellow stems, perfect for gardens.</p>
+                        <p class="plant-price">₹180</p>
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20Golden%20Bamboo%20(₹180)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CATEGORY: BLACK BAMBOO -->
+        <section id="black-bamboo" class="category-section">
+            <h2 class="category-title">Black Bamboo</h2>
+            <div class="plant-grid">
+                
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1516246415278-8d0705a3ab25?auto=format&fit=crop&w=400&q=80" alt="Classic Black Bamboo" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">Classic Black Bamboo</h3>
+                        <p class="plant-desc">Striking dark stalks that contrast beautifully with green leaves.</p>
+                        <p class="plant-price">₹250</p>
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20Classic%20Black%20Bamboo%20(₹250)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CATEGORY: NUTAN BAMBOO -->
+        <section id="nutan-bamboo" class="category-section">
+            <h2 class="category-title">Nutan Bamboo</h2>
+            <div class="plant-grid">
+                
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583592186981-d1d7237faee8?auto=format&fit=crop&w=400&q=80" alt="Nutan Bamboo Sapling" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">Nutan Bamboo Sapling</h3>
+                        <p class="plant-desc">High-quality timber bamboo, ideal for commercial plantation.</p>
+                        <p class="plant-price">₹120</p>
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20Nutan%20Bamboo%20Sapling%20(₹120)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CATEGORY: MAHOGANY PLANTS -->
+        <section id="mahogany" class="category-section">
+            <h2 class="category-title">Mahogany Plants</h2>
+            <div class="plant-grid">
+                
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1628151016147-384be8eb2434?auto=format&fit=crop&w=400&q=80" alt="African Mahogany" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">African Mahogany</h3>
+                        <p class="plant-desc">Premium timber plant. Fast growing and highly profitable.</p>
+                        <p class="plant-price">₹80</p>
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20African%20Mahogany%20(₹80)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CATEGORY: FRUIT PLANTS -->
+        <section id="fruit" class="category-section">
+            <h2 class="category-title">Fruit Plants</h2>
+            <div class="plant-grid">
+                
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1528821128474-27f963b062bf?auto=format&fit=crop&w=400&q=80" alt="Mango Tree (Grafted)" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">Mango Tree (Grafted)</h3>
+                        <p class="plant-desc">High-yield grafted mango plant. Ready to fruit in 2 years.</p>
+                        <p class="plant-price">₹200</p>
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20Mango%20Tree%20(₹200)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1596547609652-9cb5d8d736bb?auto=format&fit=crop&w=400&q=80" alt="Guava Plant" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">Guava Plant</h3>
+                        <p class="plant-desc">Sweet and large fruit variety. Suitable for home gardens.</p>
+                        <p class="plant-price">₹150</p>
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20Guava%20Plant%20(₹150)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CATEGORY: ORNAMENTAL PLANTS -->
+        <section id="ornamental" class="category-section">
+            <h2 class="category-title">Ornamental Plants</h2>
+            <div class="plant-grid">
+                
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?auto=format&fit=crop&w=400&q=80" alt="Snake Plant" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">Snake Plant</h3>
+                        <p class="plant-desc">Excellent indoor air purifier. Requires very little water.</p>
+                        <p class="plant-price">₹100</p>
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20Snake%20Plant%20(₹100)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1505066211281-ed125c006f4c?auto=format&fit=crop&w=400&q=80" alt="Areca Palm" class="plant-img">
+                    <div class="card-content">
+                        <h3 class="plant-name">Areca Palm</h3>
+                        <p class="plant-desc">Adds a tropical touch to your living room or office.</p>
+                        <p class="plant-price">₹180</p>
+                        <a href="https://wa.me/918822497896?text=Hello,%20I%20would%20like%20to%20order%20the%20Areca%20Palm%20(₹180)." target="_blank" class="wa-btn">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sumaiya Nursery. All Rights Reserved.</p>
+        <p style="font-size: 14px; margin-top: 5px;">Contact us on WhatsApp: +91 8822497896</p>
+    </footer>
+
+</body>
+</html>
